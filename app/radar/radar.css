@@ -1,0 +1,56 @@
+.navbarbutton {
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.7) !important;
+    padding: 8px 18px;
+    border: none;
+    transition: 0.3s ease;
+    backdrop-filter: blur(8px);
+}
+
+.navbarbutton:hover {
+    background: rgba(0, 0, 0, 0.9) !important;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.navicon {
+    margin: 10px;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, black, #222);
+    border-radius: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 900;
+    font-size: 22px;
+    color: white !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.navicon:hover {
+    transform: scale(1.05);
+}
+.navheader {
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 900;
+    color: rgb(91, 12, 180) !important;
+    font-size: 32px;
+    text-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+.navbarbutton a {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 900;
+    color: white !important;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+
+
+
+
+
+
+                                            

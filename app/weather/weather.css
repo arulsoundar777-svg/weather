@@ -1,0 +1,169 @@
+/* ================================
+   GLOBAL PAGE STYLING
+================================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* Smooth fade for background */
+.weather-page-bg {
+  transition: all 0.8s ease-in-out;
+}
+
+
+/* ================================
+   NAVBAR
+================================= */
+
+.navbar {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 12px 30px;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.navicon {
+  font-size: 28px;
+  padding: 8px 20px;
+  background: linear-gradient(135deg, #1f1f1f, #000);
+  color: #fff !important;
+  border-radius: 10px;
+  letter-spacing: 1px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+
+
+}
+
+/* BUTTONS */
+.navbarbutton {
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.4);
+  transition: 0.4s ease;
+}
+
+.navbarbutton:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+  transform: translateY(-3px);
+}
+
+.navbarbutton a {
+  color: white !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+/* ================================
+   CITY SELECTION SECTION
+================================= */
+
+.navheader {
+  text-shadow: 0px 0px 15px white;
+  font-size: 34px;
+  margin-bottom: 20px;
+  font-family: 'Georgia';
+  
+}
+
+.form-select {
+  border-radius: 12px;
+  border: 2px solid #007bff;
+  padding: 12px;
+  font-size: 18px;
+  background-color: rgba(255,255,255,0.9);
+  transition: 0.3s;
+}
+
+.form-select:hover {
+  box-shadow: 0px 0px 15px rgba(0, 123, 255, 0.5);
+  transform: scale(1.03);
+}
+
+
+/* ================================
+   WEATHER CARD
+================================= */
+
+.weather-card {
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.35);
+  text-align: center;
+  box-shadow: 0px 15px 30px rgba(0,0,0,0.25);
+
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+/* City Name */
+.weather-card h2 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #111;
+}
+
+/* Weather Icon Floating */
+.weather-icon {
+  width: 150px;
+  animation: float 3s infinite ease-in-out;
+}
+
+/* Temperature  */
+.temp-text {
+  font-size: 60px;
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0px 0px 15px rgba(0,123,255,0.5);
+}
+
+/* Weather Description */
+.lead {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Humidity & Wind */
+.value-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+  text-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+
+
+/* ================================
+   ANIMATIONS
+================================= */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+.shadow-text {
+  text-shadow: 0px 0px 10px white;
+}
