@@ -80,6 +80,10 @@ export default function WeatherNews() {
         <div className="wn-links">
           <a href="/radar" className="wn-link">Radar Map</a>
           <a href="/weather" className="wn-link">Weather</a>
+
+          <a href="/feedback" className="wn-link">Feedback</a>
+          <a href="/feedback/manage" className="wn-link">Reviews</a>
+
         </div>
       </nav>
 

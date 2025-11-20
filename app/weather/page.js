@@ -99,6 +99,18 @@ export default function WeatherPage() {
               <a className="nav-link" href="/weather-news">Weather News</a>
             </button>
           </li>
+
+          <li className="nav-item mx-2">
+            <button className="navbarbutton">
+              <a className="nav-link" href="/feedback">Feedback</a>
+            </button>
+          </li>
+
+          <li className="nav-item mx-2">
+            <button className="navbarbutton">
+              <a className="nav-link" href="/feedback/manage">Reviews</a>
+            </button>
+          </li>
         </ul>
       </nav>
 

@@ -1,39 +1,3 @@
-// "use client";
-// import './radar.css'
-
-// export default function WeatherRadar() {
-//   return (
-//     <div style={{ height: "100vh", width: "100%" }}>
-//         {/* Navbar */}
-//       <nav className="navbar navbar-expand-lg  px-3">
-//         <a className="navbar-brand fw-bold text-info navicon nav-link" href="/">WeatherApp</a>
-//         <ul className="navbar-nav ms-auto">
-//           <li className="nav-item mx-2">
-//             <button className="navbarbutton">            
-//               <a className="nav-link" href="/radar">Radar Map</a>
-// </button>
-//           </li>
-//           <li className="nav-item mx-2">
-//             <button className="navbarbutton">
-//             {/* <a className="nav-link" href="/weather">Weather News</a> */}
-//             <a className="nav-link" href="/weather-news">Weather News</a>
-
-
-//             </button>
-//           </li>
-//         </ul>
-//       </nav>
-//       <iframe
-//         src="https://www.rainviewer.com/map.html?loc=11.0,78.0,6&oFa=0&oC=1&oU=0&oCS=1&oF=1"
-//         width="100%"
-//         height="100%"
-//         frameBorder="0"
-//         style={{ border: 0 }}
-//         allowFullScreen
-//       ></iframe>
-//     </div>
-//   );
-// }
 
 
 
@@ -50,7 +14,9 @@ export default function WeatherRadar() {
           {/* <a href="/" className="radar-link">Home</a> */}
           <a href="/weather" className="radar-link">Weather</a>
           <a href="/weather-news" className="radar-link">News</a>
-          <a href="/radar" className="radar-link active">Radar</a>
+          <a href="/feedback" className="radar-link ">feedback</a>
+          <a href="/feedback/manage" className="radar-link ">Reviews</a>
+
         </div>
       </nav>
 
