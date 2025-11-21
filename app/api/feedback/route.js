@@ -32,7 +32,7 @@ export async function GET() {
   try {
     await connectDB();
     const feedbacks = await Feedback.find().sort({ createdAt: -1 });
-
+    // console.log(feedbacks, "get data ")
     return NextResponse.json({ feedbacks });
   } catch (err) {
     return NextResponse.json(
@@ -40,4 +40,5 @@ export async function GET() {
       { status: 500 }
     );
   }
+
 }
